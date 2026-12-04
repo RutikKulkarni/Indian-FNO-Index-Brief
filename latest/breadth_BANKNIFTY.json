@@ -1,0 +1,108 @@
+{
+ "index": "BANKNIFTY",
+ "fetched_at": "2026-12-04T14:50:41+05:30",
+ "source": "Upstox API",
+ "advancers": 13,
+ "decliners": 1,
+ "unchanged": 0,
+ "stocks": [
+  {
+   "symbol": "AUBANK",
+   "industry": "Financial Services",
+   "ltp": 959.5,
+   "prev_close": 959.0,
+   "change_pct": 0.05
+  },
+  {
+   "symbol": "AXISBANK",
+   "industry": "Financial Services",
+   "ltp": 1449.0,
+   "prev_close": 1407.5,
+   "change_pct": 2.95
+  },
+  {
+   "symbol": "BANKBARODA",
+   "industry": "Financial Services",
+   "ltp": 288.2,
+   "prev_close": 276.85,
+   "change_pct": 4.1
+  },
+  {
+   "symbol": "CANBK",
+   "industry": "Financial Services",
+   "ltp": 130.35,
+   "prev_close": 128.38,
+   "change_pct": 1.53
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "industry": "Financial Services",
+   "ltp": 355.9,
+   "prev_close": 349.0,
+   "change_pct": 1.98
+  },
+  {
+   "symbol": "HDFCBANK",
+   "industry": "Financial Services",
+   "ltp": 866.0,
+   "prev_close": 862.0,
+   "change_pct": 0.46
+  },
+  {
+   "symbol": "ICICIBANK",
+   "industry": "Financial Services",
+   "ltp": 1658.9,
+   "prev_close": 1643.0,
+   "change_pct": 0.97
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "industry": "Financial Services",
+   "ltp": 86.57,
+   "prev_close": 85.43,
+   "change_pct": 1.33
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "industry": "Financial Services",
+   "ltp": 916.9,
+   "prev_close": 926.0,
+   "change_pct": -0.98
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "industry": "Financial Services",
+   "ltp": 529.4,
+   "prev_close": 517.35,
+   "change_pct": 2.33
+  },
+  {
+   "symbol": "PNB",
+   "industry": "Financial Services",
+   "ltp": 149.53,
+   "prev_close": 145.7,
+   "change_pct": 2.63
+  },
+  {
+   "symbol": "SBIN",
+   "industry": "Financial Services",
+   "ltp": 1127.7,
+   "prev_close": 1116.0,
+   "change_pct": 1.05
+  },
+  {
+   "symbol": "UNIONBANK",
+   "industry": "Financial Services",
+   "ltp": 208.71,
+   "prev_close": 207.45,
+   "change_pct": 0.61
+  },
+  {
+   "symbol": "YESBANK",
+   "industry": "Financial Services",
+   "ltp": 17.54,
+   "prev_close": 17.4,
+   "change_pct": 0.8
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-05T03:10:53+05:30",
+ "source": "NSE block.csv",
+ "deals": [
+  {
+   "date": "04-DEC-2026",
+   "symbol": "CORONA",
+   "name": "CORONA Remedies Limited",
+   "client": "HDFC MUTUAL FUND",
+   "side": "BUY",
+   "qty": "1155926",
+   "price": "2216.50"
+  },
+  {
+   "date": "04-DEC-2026",
+   "symbol": "CORONA",
+   "name": "CORONA Remedies Limited",
+   "client": "SEPIA INVESTMENTS LIMITED",
+   "side": "SELL",
+   "qty": "1155926",
+   "price": "2216.50"
+  }
+ ]
+}

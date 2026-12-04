@@ -1,0 +1,360 @@
+{
+ "index": "NIFTY",
+ "fetched_at": "2026-12-04T14:50:41+05:30",
+ "source": "Upstox API",
+ "advancers": 20,
+ "decliners": 30,
+ "unchanged": 0,
+ "stocks": [
+  {
+   "symbol": "ADANIENT",
+   "industry": "Metals & Mining",
+   "ltp": 2617.4,
+   "prev_close": 2601.0,
+   "change_pct": 0.63
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "industry": "Services",
+   "ltp": 1909.7,
+   "prev_close": 1921.9,
+   "change_pct": -0.63
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "industry": "Healthcare",
+   "ltp": 9280.0,
+   "prev_close": 9384.0,
+   "change_pct": -1.11
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "industry": "Consumer Durables",
+   "ltp": 2589.0,
+   "prev_close": 2586.8,
+   "change_pct": 0.09
+  },
+  {
+   "symbol": "AXISBANK",
+   "industry": "Financial Services",
+   "ltp": 1449.0,
+   "prev_close": 1407.5,
+   "change_pct": 2.95
+  },
+  {
+   "symbol": "BSE",
+   "industry": "Financial Services",
+   "ltp": 4119.6,
+   "prev_close": 4078.6,
+   "change_pct": 1.01
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "industry": "Automobile and Auto Components",
+   "ltp": 10021.0,
+   "prev_close": 10170.0,
+   "change_pct": -1.47
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "industry": "Financial Services",
+   "ltp": 1067.7,
+   "prev_close": 1091.1,
+   "change_pct": -2.14
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "industry": "Financial Services",
+   "ltp": 1782.7,
+   "prev_close": 1818.0,
+   "change_pct": -1.94
+  },
+  {
+   "symbol": "BEL",
+   "industry": "Capital Goods",
+   "ltp": 419.6,
+   "prev_close": 424.2,
+   "change_pct": -1.08
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "industry": "Telecommunication",
+   "ltp": 2044.0,
+   "prev_close": 2053.9,
+   "change_pct": -0.48
+  },
+  {
+   "symbol": "CIPLA",
+   "industry": "Healthcare",
+   "ltp": 1472.8,
+   "prev_close": 1464.0,
+   "change_pct": 0.6
+  },
+  {
+   "symbol": "COALINDIA",
+   "industry": "Oil Gas & Consumable Fuels",
+   "ltp": 388.5,
+   "prev_close": 390.5,
+   "change_pct": -0.51
+  },
+  {
+   "symbol": "DRREDDY",
+   "industry": "Healthcare",
+   "ltp": 1386.5,
+   "prev_close": 1405.0,
+   "change_pct": -1.32
+  },
+  {
+   "symbol": "EICHERMOT",
+   "industry": "Automobile and Auto Components",
+   "ltp": 8106.5,
+   "prev_close": 8172.0,
+   "change_pct": -0.8
+  },
+  {
+   "symbol": "ETERNAL",
+   "industry": "Consumer Services",
+   "ltp": 372.0,
+   "prev_close": 375.95,
+   "change_pct": -1.05
+  },
+  {
+   "symbol": "GRASIM",
+   "industry": "Construction Materials",
+   "ltp": 3019.4,
+   "prev_close": 3037.8,
+   "change_pct": -0.61
+  },
+  {
+   "symbol": "HCLTECH",
+   "industry": "Information Technology",
+   "ltp": 1429.8,
+   "prev_close": 1378.5,
+   "change_pct": 3.72
+  },
+  {
+   "symbol": "HDFCBANK",
+   "industry": "Financial Services",
+   "ltp": 866.0,
+   "prev_close": 862.0,
+   "change_pct": 0.46
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "industry": "Financial Services",
+   "ltp": 579.95,
+   "prev_close": 574.4,
+   "change_pct": 0.97
+  },
+  {
+   "symbol": "HINDALCO",
+   "industry": "Metals & Mining",
+   "ltp": 911.2,
+   "prev_close": 914.25,
+   "change_pct": -0.33
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "industry": "Fast Moving Consumer Goods",
+   "ltp": 2209.4,
+   "prev_close": 2167.4,
+   "change_pct": 1.94
+  },
+  {
+   "symbol": "ICICIBANK",
+   "industry": "Financial Services",
+   "ltp": 1658.9,
+   "prev_close": 1643.0,
+   "change_pct": 0.97
+  },
+  {
+   "symbol": "ITC",
+   "industry": "Fast Moving Consumer Goods",
+   "ltp": 304.25,
+   "prev_close": 299.0,
+   "change_pct": 1.76
+  },
+  {
+   "symbol": "INFY",
+   "industry": "Information Technology",
+   "ltp": 1162.9,
+   "prev_close": 1151.8,
+   "change_pct": 0.96
+  },
+  {
+   "symbol": "INDIGO",
+   "industry": "Services",
+   "ltp": 5559.0,
+   "prev_close": 5499.0,
+   "change_pct": 1.09
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "industry": "Metals & Mining",
+   "ltp": 1308.5,
+   "prev_close": 1318.3,
+   "change_pct": -0.74
+  },
+  {
+   "symbol": "JIOFIN",
+   "industry": "Financial Services",
+   "ltp": 216.49,
+   "prev_close": 218.1,
+   "change_pct": -0.74
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "industry": "Financial Services",
+   "ltp": 529.4,
+   "prev_close": 517.35,
+   "change_pct": 2.33
+  },
+  {
+   "symbol": "LT",
+   "industry": "Construction",
+   "ltp": 4116.0,
+   "prev_close": 4130.0,
+   "change_pct": -0.34
+  },
+  {
+   "symbol": "M&M",
+   "industry": "Automobile and Auto Components",
+   "ltp": 3384.0,
+   "prev_close": 3391.0,
+   "change_pct": -0.21
+  },
+  {
+   "symbol": "MARUTI",
+   "industry": "Automobile and Auto Components",
+   "ltp": 13540.0,
+   "prev_close": 13590.0,
+   "change_pct": -0.37
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "industry": "Healthcare",
+   "ltp": 1079.9,
+   "prev_close": 1110.0,
+   "change_pct": -2.71
+  },
+  {
+   "symbol": "NTPC",
+   "industry": "Power",
+   "ltp": 321.7,
+   "prev_close": 326.3,
+   "change_pct": -1.41
+  },
+  {
+   "symbol": "NESTLEIND",
+   "industry": "Fast Moving Consumer Goods",
+   "ltp": 1298.5,
+   "prev_close": 1290.0,
+   "change_pct": 0.66
+  },
+  {
+   "symbol": "ONGC",
+   "industry": "Oil Gas & Consumable Fuels",
+   "ltp": 221.65,
+   "prev_close": 223.44,
+   "change_pct": -0.8
+  },
+  {
+   "symbol": "POWERGRID",
+   "industry": "Power",
+   "ltp": 262.2,
+   "prev_close": 265.0,
+   "change_pct": -1.06
+  },
+  {
+   "symbol": "RELIANCE",
+   "industry": "Oil Gas & Consumable Fuels",
+   "ltp": 1336.4,
+   "prev_close": 1335.7,
+   "change_pct": 0.05
+  },
+  {
+   "symbol": "SBILIFE",
+   "industry": "Financial Services",
+   "ltp": 1832.2,
+   "prev_close": 1841.2,
+   "change_pct": -0.49
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "industry": "Financial Services",
+   "ltp": 900.75,
+   "prev_close": 916.35,
+   "change_pct": -1.7
+  },
+  {
+   "symbol": "SBIN",
+   "industry": "Financial Services",
+   "ltp": 1127.7,
+   "prev_close": 1116.0,
+   "change_pct": 1.05
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "industry": "Healthcare",
+   "ltp": 1887.9,
+   "prev_close": 1900.5,
+   "change_pct": -0.66
+  },
+  {
+   "symbol": "TCS",
+   "industry": "Information Technology",
+   "ltp": 2549.8,
+   "prev_close": 2500.0,
+   "change_pct": 1.99
+  },
+  {
+   "symbol": "TATACONSUM",
+   "industry": "Fast Moving Consumer Goods",
+   "ltp": 1119.8,
+   "prev_close": 1125.8,
+   "change_pct": -0.53
+  },
+  {
+   "symbol": "TMPV",
+   "industry": "Automobile and Auto Components",
+   "ltp": 258.95,
+   "prev_close": 260.1,
+   "change_pct": -0.44
+  },
+  {
+   "symbol": "TATASTEEL",
+   "industry": "Metals & Mining",
+   "ltp": 161.1,
+   "prev_close": 161.0,
+   "change_pct": 0.06
+  },
+  {
+   "symbol": "TECHM",
+   "industry": "Information Technology",
+   "ltp": 912.85,
+   "prev_close": 896.0,
+   "change_pct": 1.88
+  },
+  {
+   "symbol": "TITAN",
+   "industry": "Consumer Durables",
+   "ltp": 4569.7,
+   "prev_close": 4612.4,
+   "change_pct": -0.93
+  },
+  {
+   "symbol": "TRENT",
+   "industry": "Consumer Services",
+   "ltp": 3350.4,
+   "prev_close": 3445.0,
+   "change_pct": -2.75
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "industry": "Construction Materials",
+   "ltp": 11917.0,
+   "prev_close": 12223.0,
+   "change_pct": -2.5
+  }
+ ]
+}
