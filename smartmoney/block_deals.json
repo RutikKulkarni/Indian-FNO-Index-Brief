@@ -1,0 +1,33 @@
+{
+ "fetched_at": "2026-12-12T12:17:59+05:30",
+ "source": "NSE block.csv",
+ "deals": [
+  {
+   "date": "11-DEC-2026",
+   "symbol": "SHADOWFAX",
+   "name": "Shadowfax Technologies L",
+   "client": "AMERICAN FUNDS INSURANCE SERIES GLOBAL SMALL CAPITALIZATION FUND",
+   "side": "BUY",
+   "qty": "55805",
+   "price": "300.40"
+  },
+  {
+   "date": "11-DEC-2026",
+   "symbol": "SHADOWFAX",
+   "name": "Shadowfax Technologies L",
+   "client": "SMALLCAP WORLD FUND INC",
+   "side": "BUY",
+   "qty": "2124526",
+   "price": "300.40"
+  },
+  {
+   "date": "11-DEC-2026",
+   "symbol": "SHADOWFAX",
+   "name": "Shadowfax Technologies L",
+   "client": "QUALCOMM VENTURES LLC",
+   "side": "SELL",
+   "qty": "2180331",
+   "price": "300.40"
+  }
+ ]
+}
