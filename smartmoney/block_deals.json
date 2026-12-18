@@ -1,0 +1,186 @@
+{
+ "fetched_at": "2026-12-18T23:55:45+05:30",
+ "source": "NSE block.csv",
+ "deals": [
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "ADITYA BIRLA SUN LIFE MUTUAL FUND",
+   "side": "BUY",
+   "qty": "210023",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "UTI MUTUAL FUND",
+   "side": "BUY",
+   "qty": "381824",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "UTI MUTUAL FUND",
+   "side": "BUY",
+   "qty": "318176",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "SOCIETE GENERALE",
+   "side": "BUY",
+   "qty": "2000000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "ADITYA BIRLA SUN LIFE MUTUAL FUND",
+   "side": "BUY",
+   "qty": "489977",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "AXIS MUTUAL FUND",
+   "side": "BUY",
+   "qty": "1300000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "BAJAJ ALLIANZ LIFE INSURANCE COMPANY LIMITED",
+   "side": "BUY",
+   "qty": "800000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "EDELWEISS MUTUAL FUND",
+   "side": "BUY",
+   "qty": "660000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "GOLDMAN SACHS BANK EUROPE SE",
+   "side": "BUY",
+   "qty": "500000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "HDFC MUTUAL FUND",
+   "side": "BUY",
+   "qty": "700000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "KOTAK MAHINDRA MUTUAL FUND",
+   "side": "BUY",
+   "qty": "950000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "MAX LIFE INSURANCE COMPANY LIMITED",
+   "side": "BUY",
+   "qty": "1300000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "MORGAN STANLEY ASIA SINGAPORE PTE",
+   "side": "BUY",
+   "qty": "1100000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "MORGAN STANLEY ASIA SINGAPORE PTE",
+   "side": "BUY",
+   "qty": "1147702",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "SBI MUTUAL FUND",
+   "side": "BUY",
+   "qty": "280000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "SBI MUTUAL FUND",
+   "side": "BUY",
+   "qty": "560000",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "SAMBHV",
+   "name": "Sambhv Steel Tubes Ltd",
+   "client": "MAHINDRA  MANULIFE MUTUAL FUND SMALL CAP FUND",
+   "side": "BUY",
+   "qty": "1500000",
+   "price": "184.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "LTR FOCUS FUND",
+   "side": "SELL",
+   "qty": "1177480",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "LENSKART",
+   "name": "Lenskart Solutions Ltd",
+   "client": "STEADVIEW CAPITAL MAURITIUS LIMITED",
+   "side": "SELL",
+   "qty": "11520222",
+   "price": "710.00"
+  },
+  {
+   "date": "18-DEC-2026",
+   "symbol": "SAMBHV",
+   "name": "Sambhv Steel Tubes Ltd",
+   "client": "ARCHANA GOYAL",
+   "side": "SELL",
+   "qty": "1500000",
+   "price": "184.00"
+  }
+ ]
+}
