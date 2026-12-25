@@ -1,0 +1,7 @@
+{
+ "index": "NIFTY",
+ "instrument_key": "NSE_INDEX|Nifty 50",
+ "interval": "1minute",
+ "fetched_at": "2026-12-25T15:30:35+05:30",
+ "candles": []
+}

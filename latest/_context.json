@@ -1,0 +1,34 @@
+{
+ "fetched_at": "2026-12-25T15:30:25+05:30",
+ "source": "Upstox API (analytics token)",
+ "india_vix": 12.66,
+ "india_vix_prev_close": 13.07,
+ "resolved_keys": {
+  "NIFTY": "NSE_INDEX|Nifty 50",
+  "BANKNIFTY": "NSE_INDEX|Nifty Bank",
+  "FINNIFTY": "NSE_INDEX|Nifty Fin Service",
+  "MIDCPNIFTY": "NSE_INDEX|NIFTY MID SELECT",
+  "NIFTYNXT50": "NSE_INDEX|Nifty Next 50",
+  "SENSEX": "BSE_INDEX|SENSEX",
+  "BANKEX": "BSE_INDEX|BANKEX"
+ },
+ "status": {
+  "BANKEX": "ok (261 strikes, expiry 2026-12-31)",
+  "BANKNIFTY": "ok (228 strikes, expiry 2026-12-29)",
+  "FINNIFTY": "ok (168 strikes, expiry 2026-12-29)",
+  "MIDCPNIFTY": "ok (183 strikes, expiry 2026-12-29)",
+  "NIFTY": "ok (185 strikes, expiry 2026-12-29)",
+  "NIFTYNXT50": "ok (239 strikes, expiry 2026-12-29)",
+  "SENSEX": "ok (268 strikes, expiry 2026-12-31)"
+ },
+ "burst": null,
+ "log": [
+  "2026-12-25T15:30:25+05:30 BANKEX: ok (261 strikes, expiry 2026-12-31)",
+  "2026-12-25T15:30:25+05:30 BANKNIFTY: ok (228 strikes, expiry 2026-12-29)",
+  "2026-12-25T15:30:25+05:30 FINNIFTY: ok (168 strikes, expiry 2026-12-29)",
+  "2026-12-25T15:30:25+05:30 MIDCPNIFTY: ok (183 strikes, expiry 2026-12-29)",
+  "2026-12-25T15:30:25+05:30 NIFTY: ok (185 strikes, expiry 2026-12-29)",
+  "2026-12-25T15:30:25+05:30 NIFTYNXT50: ok (239 strikes, expiry 2026-12-29)",
+  "2026-12-25T15:30:25+05:30 SENSEX: ok (268 strikes, expiry 2026-12-31)"
+ ]
+}

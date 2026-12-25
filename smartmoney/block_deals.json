@@ -1,0 +1,114 @@
+{
+ "fetched_at": "2026-12-26T00:58:39+05:30",
+ "source": "NSE block.csv",
+ "deals": [
+  {
+   "date": "24-DEC-2026",
+   "symbol": "DIVISLAB",
+   "name": "Divi's Laboratories Limit",
+   "client": "VALIANT CAPITAL MASTER FUND L P",
+   "side": "BUY",
+   "qty": "68025",
+   "price": "12888.00"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "DMART",
+   "name": "Avenue Supermarts Limited",
+   "client": "VALIANT CAPITAL MASTER FUND L P",
+   "side": "BUY",
+   "qty": "91382",
+   "price": "3414.00"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "M&MFIN",
+   "name": "Mahindra & Mahindra Finan",
+   "client": "VALIANT CAPITAL MASTER FUND L P",
+   "side": "BUY",
+   "qty": "1273502",
+   "price": "254.05"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Ltd",
+   "client": "VALIANT CAPITAL MASTER FUND L P",
+   "side": "BUY",
+   "qty": "337692",
+   "price": "1225.20"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "TITAN",
+   "name": "Titan Company Limited",
+   "client": "VALIANT CAPITAL MASTER FUND L P",
+   "side": "BUY",
+   "qty": "108905",
+   "price": "4802.90"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "ZOTA",
+   "name": "Zota Health Care Limited",
+   "client": "VALIANT CAPITAL MASTER FUND L P",
+   "side": "BUY",
+   "qty": "489571",
+   "price": "1371.60"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "DIVISLAB",
+   "name": "Divi's Laboratories Limit",
+   "client": "VALIANT MAURITIUS PARTNERS LIMITED",
+   "side": "SELL",
+   "qty": "68025",
+   "price": "12888.00"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "DMART",
+   "name": "Avenue Supermarts Limited",
+   "client": "VALIANT MAURITIUS PARTNERS LIMITED",
+   "side": "SELL",
+   "qty": "91382",
+   "price": "3414.00"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "M&MFIN",
+   "name": "Mahindra & Mahindra Finan",
+   "client": "VALIANT MAURITIUS PARTNERS LIMITED",
+   "side": "SELL",
+   "qty": "1273502",
+   "price": "254.05"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Ltd",
+   "client": "VALIANT MAURITIUS PARTNERS LIMITED",
+   "side": "SELL",
+   "qty": "337692",
+   "price": "1225.20"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "TITAN",
+   "name": "Titan Company Limited",
+   "client": "VALIANT MAURITIUS PARTNERS LIMITED",
+   "side": "SELL",
+   "qty": "108905",
+   "price": "4802.90"
+  },
+  {
+   "date": "24-DEC-2026",
+   "symbol": "ZOTA",
+   "name": "Zota Health Care Limited",
+   "client": "VALIANT MAURITIUS PARTNERS LIMITED",
+   "side": "SELL",
+   "qty": "489571",
+   "price": "1371.60"
+  }
+ ]
+}

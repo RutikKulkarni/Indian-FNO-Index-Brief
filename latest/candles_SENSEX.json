@@ -1,0 +1,7 @@
+{
+ "index": "SENSEX",
+ "instrument_key": "BSE_INDEX|SENSEX",
+ "interval": "1minute",
+ "fetched_at": "2026-12-25T15:30:36+05:30",
+ "candles": []
+}
