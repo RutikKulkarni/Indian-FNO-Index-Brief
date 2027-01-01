@@ -1,0 +1,536 @@
+{
+ "fetched_at": "2027-01-02T02:31:35+05:30",
+ "source": "NSE participant-wise OI (nsearchives)",
+ "days": [
+  {
+   "date": "2026-12-18",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 171363,
+     "fut_idx_short": 72725,
+     "fut_stk_long": 3363476,
+     "fut_stk_short": 295019,
+     "opt_idx_call_long": 3631731,
+     "opt_idx_put_long": 3255041,
+     "opt_idx_call_short": 3647094,
+     "opt_idx_put_short": 3672124,
+     "total_long": 14112319,
+     "total_short": 10139305
+    },
+    "DII": {
+     "fut_idx_long": 45936,
+     "fut_idx_short": 28938,
+     "fut_stk_long": 371840,
+     "fut_stk_short": 4485671,
+     "opt_idx_call_long": 8099,
+     "opt_idx_put_long": 53461,
+     "opt_idx_call_short": 2030,
+     "opt_idx_put_short": 1864,
+     "total_long": 562960,
+     "total_short": 5092100
+    },
+    "FII": {
+     "fut_idx_long": 46339,
+     "fut_idx_short": 141284,
+     "fut_stk_long": 3490070,
+     "fut_stk_short": 2767288,
+     "opt_idx_call_long": 611081,
+     "opt_idx_put_long": 859987,
+     "opt_idx_call_short": 737121,
+     "opt_idx_put_short": 643788,
+     "total_long": 5671458,
+     "total_short": 5052179
+    },
+    "PRO": {
+     "fut_idx_long": 25916,
+     "fut_idx_short": 46607,
+     "fut_stk_long": 832655,
+     "fut_stk_short": 510063,
+     "opt_idx_call_long": 1137018,
+     "opt_idx_put_long": 1095296,
+     "opt_idx_call_short": 1001683,
+     "opt_idx_put_short": 946009,
+     "total_long": 5332356,
+     "total_short": 5395509
+    }
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 183229,
+     "fut_idx_short": 71151,
+     "fut_stk_long": 3416299,
+     "fut_stk_short": 294819,
+     "opt_idx_call_long": 4999810,
+     "opt_idx_put_long": 3113689,
+     "opt_idx_call_short": 4721636,
+     "opt_idx_put_short": 3613097,
+     "total_long": 15521218,
+     "total_short": 11194202
+    },
+    "DII": {
+     "fut_idx_long": 42095,
+     "fut_idx_short": 28926,
+     "fut_stk_long": 371554,
+     "fut_stk_short": 4514869,
+     "opt_idx_call_long": 8699,
+     "opt_idx_put_long": 51434,
+     "opt_idx_call_short": 2188,
+     "opt_idx_put_short": 1274,
+     "total_long": 555070,
+     "total_short": 5121111
+    },
+    "FII": {
+     "fut_idx_long": 45190,
+     "fut_idx_short": 145279,
+     "fut_stk_long": 3483973,
+     "fut_stk_short": 2781522,
+     "opt_idx_call_long": 741505,
+     "opt_idx_put_long": 906571,
+     "opt_idx_call_short": 963839,
+     "opt_idx_put_short": 612605,
+     "total_long": 5849459,
+     "total_short": 5305948
+    },
+    "PRO": {
+     "fut_idx_long": 27227,
+     "fut_idx_short": 52385,
+     "fut_stk_long": 851727,
+     "fut_stk_short": 532343,
+     "opt_idx_call_long": 1458374,
+     "opt_idx_put_long": 1019072,
+     "opt_idx_call_short": 1520725,
+     "opt_idx_put_short": 863790,
+     "total_long": 5639949,
+     "total_short": 5944435
+    }
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 184249,
+     "fut_idx_short": 63886,
+     "fut_stk_long": 3416832,
+     "fut_stk_short": 290968,
+     "opt_idx_call_long": 2846431,
+     "opt_idx_put_long": 2042225,
+     "opt_idx_call_short": 2665128,
+     "opt_idx_put_short": 2500822,
+     "total_long": 12104533,
+     "total_short": 7927759
+    },
+    "DII": {
+     "fut_idx_long": 37519,
+     "fut_idx_short": 29006,
+     "fut_stk_long": 369250,
+     "fut_stk_short": 4549565,
+     "opt_idx_call_long": 7399,
+     "opt_idx_put_long": 49720,
+     "opt_idx_call_short": 1422,
+     "opt_idx_put_short": 1279,
+     "total_long": 545386,
+     "total_short": 5162236
+    },
+    "FII": {
+     "fut_idx_long": 46137,
+     "fut_idx_short": 150807,
+     "fut_stk_long": 3521748,
+     "fut_stk_short": 2797342,
+     "opt_idx_call_long": 505023,
+     "opt_idx_put_long": 723925,
+     "opt_idx_call_short": 671523,
+     "opt_idx_put_short": 391618,
+     "total_long": 5489207,
+     "total_short": 4826314
+    },
+    "PRO": {
+     "fut_idx_long": 32085,
+     "fut_idx_short": 56291,
+     "fut_stk_long": 876568,
+     "fut_stk_short": 546523,
+     "opt_idx_call_long": 821294,
+     "opt_idx_put_long": 678870,
+     "opt_idx_call_short": 842074,
+     "opt_idx_put_short": 601021,
+     "total_long": 4743604,
+     "total_short": 4966420
+    }
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 185377,
+     "fut_idx_short": 65988,
+     "fut_stk_long": 3398817,
+     "fut_stk_short": 272388,
+     "opt_idx_call_long": 3265812,
+     "opt_idx_put_long": 2498493,
+     "opt_idx_call_short": 3134479,
+     "opt_idx_put_short": 2941852,
+     "total_long": 12935466,
+     "total_short": 8817736
+    },
+    "DII": {
+     "fut_idx_long": 36381,
+     "fut_idx_short": 29057,
+     "fut_stk_long": 372814,
+     "fut_stk_short": 4580447,
+     "opt_idx_call_long": 7939,
+     "opt_idx_put_long": 49265,
+     "opt_idx_call_short": 1592,
+     "opt_idx_put_short": 1279,
+     "total_long": 546366,
+     "total_short": 5207994
+    },
+    "FII": {
+     "fut_idx_long": 56095,
+     "fut_idx_short": 162681,
+     "fut_stk_long": 3542410,
+     "fut_stk_short": 2797957,
+     "opt_idx_call_long": 576502,
+     "opt_idx_put_long": 832931,
+     "opt_idx_call_short": 745512,
+     "opt_idx_put_short": 505495,
+     "total_long": 5716542,
+     "total_short": 5027524
+    },
+    "PRO": {
+     "fut_idx_long": 33883,
+     "fut_idx_short": 54010,
+     "fut_stk_long": 862661,
+     "fut_stk_short": 525910,
+     "opt_idx_call_long": 902495,
+     "opt_idx_put_long": 821217,
+     "opt_idx_call_short": 871165,
+     "opt_idx_put_short": 753280,
+     "total_long": 4984890,
+     "total_short": 5130010
+    }
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 189079,
+     "fut_idx_short": 67198,
+     "fut_stk_long": 3405545,
+     "fut_stk_short": 263908,
+     "opt_idx_call_long": 4196964,
+     "opt_idx_put_long": 2613512,
+     "opt_idx_call_short": 3986836,
+     "opt_idx_put_short": 3260115,
+     "total_long": 13819351,
+     "total_short": 9913252
+    },
+    "DII": {
+     "fut_idx_long": 41099,
+     "fut_idx_short": 27557,
+     "fut_stk_long": 383510,
+     "fut_stk_short": 4585658,
+     "opt_idx_call_long": 8699,
+     "opt_idx_put_long": 48075,
+     "opt_idx_call_short": 2202,
+     "opt_idx_put_short": 1779,
+     "total_long": 561758,
+     "total_short": 5209054
+    },
+    "FII": {
+     "fut_idx_long": 49073,
+     "fut_idx_short": 160330,
+     "fut_stk_long": 3547480,
+     "fut_stk_short": 2827113,
+     "opt_idx_call_long": 657258,
+     "opt_idx_put_long": 890439,
+     "opt_idx_call_short": 870802,
+     "opt_idx_put_short": 509030,
+     "total_long": 5848350,
+     "total_short": 5181622
+    },
+    "PRO": {
+     "fut_idx_long": 34061,
+     "fut_idx_short": 58227,
+     "fut_stk_long": 864915,
+     "fut_stk_short": 524771,
+     "opt_idx_call_long": 1165220,
+     "opt_idx_put_long": 996427,
+     "opt_idx_call_short": 1168301,
+     "opt_idx_put_short": 777529,
+     "total_long": 5429248,
+     "total_short": 5354780
+    }
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 186956,
+     "fut_idx_short": 66572,
+     "fut_stk_long": 3367708,
+     "fut_stk_short": 251895,
+     "opt_idx_call_long": 4157545,
+     "opt_idx_put_long": 3621504,
+     "opt_idx_call_short": 4050282,
+     "opt_idx_put_short": 3976571,
+     "total_long": 14514035,
+     "total_short": 10562854
+    },
+    "DII": {
+     "fut_idx_long": 41666,
+     "fut_idx_short": 27557,
+     "fut_stk_long": 395076,
+     "fut_stk_short": 4611469,
+     "opt_idx_call_long": 8999,
+     "opt_idx_put_long": 54169,
+     "opt_idx_call_short": 3978,
+     "opt_idx_put_short": 2029,
+     "total_long": 582459,
+     "total_short": 5243744
+    },
+    "FII": {
+     "fut_idx_long": 52097,
+     "fut_idx_short": 168100,
+     "fut_stk_long": 3573799,
+     "fut_stk_short": 2808033,
+     "opt_idx_call_long": 734802,
+     "opt_idx_put_long": 988027,
+     "opt_idx_call_short": 908317,
+     "opt_idx_put_short": 753159,
+     "total_long": 6010551,
+     "total_short": 5380723
+    },
+    "PRO": {
+     "fut_idx_long": 42290,
+     "fut_idx_short": 60780,
+     "fut_stk_long": 853533,
+     "fut_stk_short": 518719,
+     "opt_idx_call_long": 1237266,
+     "opt_idx_put_long": 1187493,
+     "opt_idx_call_short": 1176035,
+     "opt_idx_put_short": 1119433,
+     "total_long": 5679096,
+     "total_short": 5598820
+    }
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 165015,
+     "fut_idx_short": 54618,
+     "fut_stk_long": 3250474,
+     "fut_stk_short": 191259,
+     "opt_idx_call_long": 2237041,
+     "opt_idx_put_long": 1597092,
+     "opt_idx_call_short": 2092863,
+     "opt_idx_put_short": 2068392,
+     "total_long": 8650147,
+     "total_short": 5633817
+    },
+    "DII": {
+     "fut_idx_long": 35577,
+     "fut_idx_short": 28653,
+     "fut_stk_long": 263563,
+     "fut_stk_short": 4385097,
+     "opt_idx_call_long": 1993,
+     "opt_idx_put_long": 43576,
+     "opt_idx_call_short": 210,
+     "opt_idx_put_short": 270,
+     "total_long": 391575,
+     "total_short": 4591544
+    },
+    "FII": {
+     "fut_idx_long": 32416,
+     "fut_idx_short": 117633,
+     "fut_stk_long": 3351753,
+     "fut_stk_short": 2702518,
+     "opt_idx_call_long": 323678,
+     "opt_idx_put_long": 583509,
+     "opt_idx_call_short": 502717,
+     "opt_idx_put_short": 272939,
+     "total_long": 4472396,
+     "total_short": 3743146
+    },
+    "PRO": {
+     "fut_idx_long": 17517,
+     "fut_idx_short": 49621,
+     "fut_stk_long": 707787,
+     "fut_stk_short": 294703,
+     "opt_idx_call_long": 570419,
+     "opt_idx_put_long": 562237,
+     "opt_idx_call_short": 537340,
+     "opt_idx_put_short": 444813,
+     "total_long": 2916626,
+     "total_short": 2462237
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 172747,
+     "fut_idx_short": 56214,
+     "fut_stk_long": 3254291,
+     "fut_stk_short": 211677,
+     "opt_idx_call_long": 3380947,
+     "opt_idx_put_long": 2006962,
+     "opt_idx_call_short": 3059620,
+     "opt_idx_put_short": 2495545,
+     "total_long": 10482337,
+     "total_short": 7261808
+    },
+    "DII": {
+     "fut_idx_long": 36536,
+     "fut_idx_short": 28653,
+     "fut_stk_long": 274077,
+     "fut_stk_short": 4432327,
+     "opt_idx_call_long": 7696,
+     "opt_idx_put_long": 43741,
+     "opt_idx_call_short": 1178,
+     "opt_idx_put_short": 440,
+     "total_long": 410552,
+     "total_short": 4703674
+    },
+    "FII": {
+     "fut_idx_long": 34773,
+     "fut_idx_short": 125386,
+     "fut_stk_long": 3381773,
+     "fut_stk_short": 2687886,
+     "opt_idx_call_long": 435333,
+     "opt_idx_put_long": 679881,
+     "opt_idx_call_short": 689106,
+     "opt_idx_put_short": 341729,
+     "total_long": 4768179,
+     "total_short": 4060412
+    },
+    "PRO": {
+     "fut_idx_long": 22649,
+     "fut_idx_short": 56452,
+     "fut_stk_long": 740535,
+     "fut_stk_short": 318786,
+     "opt_idx_call_long": 900976,
+     "opt_idx_put_long": 694828,
+     "opt_idx_call_short": 975047,
+     "opt_idx_put_short": 587698,
+     "total_long": 3622965,
+     "total_short": 3258139
+    }
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 172971,
+     "fut_idx_short": 57631,
+     "fut_stk_long": 3253504,
+     "fut_stk_short": 219343,
+     "opt_idx_call_long": 3248290,
+     "opt_idx_put_long": 2532554,
+     "opt_idx_call_short": 3150723,
+     "opt_idx_put_short": 2978468,
+     "total_long": 11003343,
+     "total_short": 7944602
+    },
+    "DII": {
+     "fut_idx_long": 36917,
+     "fut_idx_short": 26166,
+     "fut_stk_long": 280794,
+     "fut_stk_short": 4451988,
+     "opt_idx_call_long": 8396,
+     "opt_idx_put_long": 50971,
+     "opt_idx_call_short": 1578,
+     "opt_idx_put_short": 390,
+     "total_long": 428072,
+     "total_short": 4780329
+    },
+    "FII": {
+     "fut_idx_long": 36515,
+     "fut_idx_short": 136004,
+     "fut_stk_long": 3398549,
+     "fut_stk_short": 2682252,
+     "opt_idx_call_long": 481700,
+     "opt_idx_put_long": 723421,
+     "opt_idx_call_short": 685113,
+     "opt_idx_put_short": 427290,
+     "total_long": 4922456,
+     "total_short": 4198801
+    },
+    "PRO": {
+     "fut_idx_long": 22469,
+     "fut_idx_short": 49071,
+     "fut_stk_long": 744969,
+     "fut_stk_short": 324233,
+     "opt_idx_call_long": 885410,
+     "opt_idx_put_long": 769793,
+     "opt_idx_call_short": 786381,
+     "opt_idx_put_short": 670590,
+     "total_long": 3789959,
+     "total_short": 3220098
+    }
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "participants": {
+    "CLIENT": {
+     "fut_idx_long": 171260,
+     "fut_idx_short": 58852,
+     "fut_stk_long": 3258528,
+     "fut_stk_short": 227523,
+     "opt_idx_call_long": 3841370,
+     "opt_idx_put_long": 3003793,
+     "opt_idx_call_short": 3787324,
+     "opt_idx_put_short": 3381550,
+     "total_long": 12248466,
+     "total_short": 9096723
+    },
+    "DII": {
+     "fut_idx_long": 37432,
+     "fut_idx_short": 26166,
+     "fut_stk_long": 285222,
+     "fut_stk_short": 4443222,
+     "opt_idx_call_long": 8546,
+     "opt_idx_put_long": 51348,
+     "opt_idx_call_short": 1748,
+     "opt_idx_put_short": 640,
+     "total_long": 432885,
+     "total_short": 4823175
+    },
+    "FII": {
+     "fut_idx_long": 37083,
+     "fut_idx_short": 138445,
+     "fut_stk_long": 3401661,
+     "fut_stk_short": 2689186,
+     "opt_idx_call_long": 503102,
+     "opt_idx_put_long": 708609,
+     "opt_idx_call_short": 687995,
+     "opt_idx_put_short": 482072,
+     "total_long": 4953755,
+     "total_short": 4299381
+    },
+    "PRO": {
+     "fut_idx_long": 22411,
+     "fut_idx_short": 44723,
+     "fut_stk_long": 742303,
+     "fut_stk_short": 327783,
+     "opt_idx_call_long": 897748,
+     "opt_idx_put_long": 888442,
+     "opt_idx_call_short": 773698,
+     "opt_idx_put_short": 787929,
+     "total_long": 3982795,
+     "total_short": 3398622
+    }
+   }
+  }
+ ]
+}

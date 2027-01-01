@@ -1,0 +1,34 @@
+{
+ "fetched_at": "2027-01-01T08:46:54+05:30",
+ "source": "Upstox API (analytics token)",
+ "india_vix": 13.37,
+ "india_vix_prev_close": 13.39,
+ "resolved_keys": {
+  "NIFTY": "NSE_INDEX|Nifty 50",
+  "BANKNIFTY": "NSE_INDEX|Nifty Bank",
+  "FINNIFTY": "NSE_INDEX|Nifty Fin Service",
+  "MIDCPNIFTY": "NSE_INDEX|NIFTY MID SELECT",
+  "NIFTYNXT50": "NSE_INDEX|Nifty Next 50",
+  "SENSEX": "BSE_INDEX|SENSEX",
+  "BANKEX": "BSE_INDEX|BANKEX"
+ },
+ "status": {
+  "BANKEX": "ok (254 strikes, expiry 2027-01-28)",
+  "BANKNIFTY": "ok (225 strikes, expiry 2027-01-25)",
+  "FINNIFTY": "ok (128 strikes, expiry 2027-01-25)",
+  "MIDCPNIFTY": "ok (174 strikes, expiry 2027-01-25)",
+  "NIFTY": "ok (88 strikes, expiry 2027-01-05)",
+  "NIFTYNXT50": "ok (198 strikes, expiry 2027-01-25)",
+  "SENSEX": "ok (160 strikes, expiry 2027-01-07)"
+ },
+ "burst": null,
+ "log": [
+  "2027-01-01T08:46:54+05:30 BANKEX: ok (254 strikes, expiry 2027-01-28)",
+  "2027-01-01T08:46:54+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T08:46:54+05:30 FINNIFTY: ok (128 strikes, expiry 2027-01-25)",
+  "2027-01-01T08:46:54+05:30 MIDCPNIFTY: ok (174 strikes, expiry 2027-01-25)",
+  "2027-01-01T08:46:54+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T08:46:54+05:30 NIFTYNXT50: ok (198 strikes, expiry 2027-01-25)",
+  "2027-01-01T08:46:54+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)"
+ ]
+}

@@ -1,0 +1,1518 @@
+{
+ "fetched_at": "2027-01-02T02:31:35+05:30",
+ "source": "NSE bulk.csv",
+ "deals": [
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": "293319",
+   "price": "172.41"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "715096",
+   "price": "171.90"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "BUY",
+   "qty": "294468",
+   "price": "171.81"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": "568891",
+   "price": "171.30"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": "317303",
+   "price": "170.92"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "412727",
+   "price": "171.52"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": "511449",
+   "price": "172.90"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": "233728",
+   "price": "171.88"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "392445",
+   "price": "171.87"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "AONESTEELS",
+   "name": "A-One Steels India Ltd",
+   "client": "HDFC MUTUAL FUND",
+   "side": "BUY",
+   "qty": "1000000",
+   "price": "322.45"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "AONESTEELS",
+   "name": "A-One Steels India Ltd",
+   "client": "NEO APEX SHARE BROKING SERVICES LLP",
+   "side": "BUY",
+   "qty": "640863",
+   "price": "323.12"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "197341",
+   "price": "509.34"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "2819993",
+   "price": "140.97"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1435506",
+   "price": "140.88"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": "2767174",
+   "price": "141.42"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "PLUSWEALTH CAPITAL MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": "891149",
+   "price": "141.09"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "BUY",
+   "qty": "790739",
+   "price": "140.45"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "677932",
+   "price": "139.92"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": "1319311",
+   "price": "140.18"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "BUY",
+   "qty": "756508",
+   "price": "141.01"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": "676108",
+   "price": "140.50"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1229287",
+   "price": "140.49"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": "2117225",
+   "price": "140.78"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": "1766430",
+   "price": "140.90"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
+   "side": "BUY",
+   "qty": "1300000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
+   "side": "BUY",
+   "qty": "921053",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "CUPID",
+   "name": "Cupid Limited",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "BUY",
+   "qty": "7955268",
+   "price": "212.67"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "CUPID",
+   "name": "Cupid Limited",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "11485267",
+   "price": "212.01"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "CUPID",
+   "name": "Cupid Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "7567208",
+   "price": "219.83"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "FISCHER",
+   "name": "Fischer Medical Venture L",
+   "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "3506863",
+   "price": "21.48"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "HUBTOWN",
+   "name": "Ackruti City Limited",
+   "client": "NEO APEX SHARE BROKING SERVICES LLP",
+   "side": "BUY",
+   "qty": "967615",
+   "price": "115.67"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "785552",
+   "price": "287.01"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": "871297",
+   "price": "285.25"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "2543876",
+   "price": "288.28"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "709884",
+   "price": "285.25"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "757492",
+   "price": "285.43"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": "1012310",
+   "price": "286.07"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": "1843446",
+   "price": "286.24"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JYOTIRES",
+   "name": "Jyoti Resins & Adhesive L",
+   "client": "ASHUTOSH  TAPARIA",
+   "side": "BUY",
+   "qty": "64315",
+   "price": "885.78"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "966181",
+   "price": "97.99"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1417782",
+   "price": "99.25"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "790183",
+   "price": "98.14"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1128682",
+   "price": "98.77"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "941293",
+   "price": "98.13"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": "1102227",
+   "price": "98.05"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1494562",
+   "price": "98.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": "1144686",
+   "price": "98.70"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ONEPOINT",
+   "name": "One Point One Sol Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1354122",
+   "price": "50.97"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "PAISALO",
+   "name": "Paisalo Digital Limited",
+   "client": "MISHIKA MERCHANTS PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "6182265",
+   "price": "71.44"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "PAISALO",
+   "name": "Paisalo Digital Limited",
+   "client": "ACHINTYA SECURITIES LIMITED",
+   "side": "BUY",
+   "qty": "5474699",
+   "price": "71.42"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "PATANJALI",
+   "name": "Patanjali Foods Limited",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "side": "BUY",
+   "qty": "5990674",
+   "price": "253.90"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "RKEC",
+   "name": "RKEC Projects Limited",
+   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "167150",
+   "price": "20.40"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "SHREEJISPG",
+   "name": "Shreeji Shipping Global L",
+   "client": "XL ENERGY LIMITED",
+   "side": "BUY",
+   "qty": "1804906",
+   "price": "662.67"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "XL ENERGY LIMITED",
+   "side": "BUY",
+   "qty": "1000000",
+   "price": "436.95"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "EVERDELIVER LOGISTICS PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "450000",
+   "price": "436.95"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "L7 HITECH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "3017000",
+   "price": "436.96"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "580098",
+   "price": "437.35"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "SETU SECURITIES PVT LTD",
+   "side": "BUY",
+   "qty": "209146",
+   "price": "437.05"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "NEO APEX SHARE BROKING SERVICES LLP",
+   "side": "BUY",
+   "qty": "500033",
+   "price": "437.08"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1960208",
+   "price": "211.71"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1916784",
+   "price": "214.66"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "3712723",
+   "price": "212.36"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "BLITZQUANT RESEARCH LLP",
+   "side": "BUY",
+   "qty": "2619974",
+   "price": "211.01"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "QI-CAP INVESTMENTS PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "572203",
+   "price": "206.45"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "420203",
+   "price": "217.95"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "BUY",
+   "qty": "1381714",
+   "price": "210.57"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "992457",
+   "price": "214.07"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "950387",
+   "price": "214.44"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": "893854",
+   "price": "209.03"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "SHARE INDIA SECURITIES LIMITED",
+   "side": "BUY",
+   "qty": "474288",
+   "price": "211.82"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": "657559",
+   "price": "212.58"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1503463",
+   "price": "210.50"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": "2475661",
+   "price": "210.09"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "1597839",
+   "price": "207.92"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "BUY",
+   "qty": "1265998",
+   "price": "211.96"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": "2378267",
+   "price": "212.28"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MATHISYS QUANTCAP LLP",
+   "side": "BUY",
+   "qty": "726369",
+   "price": "211.30"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "824555",
+   "price": "215.77"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "424630",
+   "price": "217.96"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": "2081949",
+   "price": "208.21"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "WAAREERTL",
+   "name": "Waaree Renewable Tech Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": "534689",
+   "price": "614.25"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "WAAREERTL",
+   "name": "Waaree Renewable Tech Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": "741246",
+   "price": "613.70"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "WCART-RE",
+   "name": "Womancart Ltd",
+   "client": "NARENDER SINGH",
+   "side": "BUY",
+   "qty": "4788",
+   "price": "0.60"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "YAAP",
+   "name": "Yaap Digital Limited",
+   "client": "NAMIT JAIN",
+   "side": "BUY",
+   "qty": "109000",
+   "price": "72.47"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "YOGIRAJ",
+   "name": "Yogiraj Powertech Limited",
+   "client": "DEVANSHI MANOJKUMAR AGARWAL",
+   "side": "BUY",
+   "qty": "139200",
+   "price": "35.55"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "YOGIRAJ",
+   "name": "Yogiraj Powertech Limited",
+   "client": "JEET PARESH VAGHANI",
+   "side": "BUY",
+   "qty": "139200",
+   "price": "35.55"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "715096",
+   "price": "172.03"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "389519",
+   "price": "172.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": "293319",
+   "price": "172.41"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": "235153",
+   "price": "171.21"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": "511449",
+   "price": "172.89"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "412727",
+   "price": "171.65"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": "317303",
+   "price": "171.06"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": "568891",
+   "price": "171.47"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ADROITIND",
+   "name": "Adroit Industries (I) Ltd",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "SELL",
+   "qty": "294468",
+   "price": "172.03"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "AONESTEELS",
+   "name": "A-One Steels India Ltd",
+   "client": "NEO APEX SHARE BROKING SERVICES LLP",
+   "side": "SELL",
+   "qty": "615863",
+   "price": "322.78"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "215658",
+   "price": "510.24"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "2819993",
+   "price": "141.13"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "PLUSWEALTH CAPITAL MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": "891149",
+   "price": "141.17"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1229287",
+   "price": "140.55"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "SELL",
+   "qty": "790739",
+   "price": "140.47"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": "1769942",
+   "price": "140.89"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "SELL",
+   "qty": "756508",
+   "price": "141.03"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": "676108",
+   "price": "140.58"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1424301",
+   "price": "140.95"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": "2767174",
+   "price": "141.44"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": "1319311",
+   "price": "140.23"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": "2117225",
+   "price": "140.88"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BAJEL",
+   "name": "Bajel Projects Limited",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "677932",
+   "price": "140.27"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MIH INVESTMENTS ONE B.V.",
+   "side": "SELL",
+   "qty": "6080438",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "CUPID",
+   "name": "Cupid Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "7021951",
+   "price": "220.71"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "CUPID",
+   "name": "Cupid Limited",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "SELL",
+   "qty": "8153701",
+   "price": "211.03"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "CUPID",
+   "name": "Cupid Limited",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "11756098",
+   "price": "212.71"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "FISCHER",
+   "name": "Fischer Medical Venture L",
+   "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "5090384",
+   "price": "21.64"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "HUBTOWN",
+   "name": "Ackruti City Limited",
+   "client": "NEO APEX SHARE BROKING SERVICES LLP",
+   "side": "SELL",
+   "qty": "698937",
+   "price": "123.63"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": "1935045",
+   "price": "287.23"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": "1012310",
+   "price": "286.03"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": "871297",
+   "price": "285.49"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "757492",
+   "price": "285.57"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "2542483",
+   "price": "288.43"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "793581",
+   "price": "287.01"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JSLL",
+   "name": "Jeena Sikho Lifecare Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "788520",
+   "price": "287.31"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "JYOTIRES",
+   "name": "Jyoti Resins & Adhesive L",
+   "client": "ARUNA TAPARIA",
+   "side": "SELL",
+   "qty": "69000",
+   "price": "883.94"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1136817",
+   "price": "98.71"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1255640",
+   "price": "97.75"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1417782",
+   "price": "99.32"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "790183",
+   "price": "98.17"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "975388",
+   "price": "98.09"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": "1144686",
+   "price": "98.56"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "941293",
+   "price": "98.18"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "KALAMANDIR",
+   "name": "Sai Silks (Kalamandir) L",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": "1153645",
+   "price": "97.76"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "MARKOLINES",
+   "name": "Markolines Pavement Tec L",
+   "client": "MANGALSUDHA VINIMAY PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "124019",
+   "price": "171.85"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "MCLOUD",
+   "name": "Magellanic Cloud Limited",
+   "client": "EVELYN MERCHANTS PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "4000000",
+   "price": "14.56"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "NECCLTD",
+   "name": "North East Carry Corp Ltd",
+   "client": "GREENBUCKS SECURITIES (P) LTD",
+   "side": "SELL",
+   "qty": "623899",
+   "price": "23.46"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "ONEPOINT",
+   "name": "One Point One Sol Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1588470",
+   "price": "50.59"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "PAISALO",
+   "name": "Paisalo Digital Limited",
+   "client": "ACHINTYA SECURITIES LIMITED",
+   "side": "SELL",
+   "qty": "5474699",
+   "price": "71.41"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "PAISALO",
+   "name": "Paisalo Digital Limited",
+   "client": "MISHIKA MERCHANTS PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "4682265",
+   "price": "71.45"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "PATANJALI",
+   "name": "Patanjali Foods Limited",
+   "client": "GRAVITON RESEARCH CAPITAL LLP",
+   "side": "SELL",
+   "qty": "6023523",
+   "price": "253.85"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "RKEC",
+   "name": "RKEC Projects Limited",
+   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "167150",
+   "price": "20.44"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "L7 HITECH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "4064",
+   "price": "438.33"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "SETU SECURITIES PVT LTD",
+   "side": "SELL",
+   "qty": "389146",
+   "price": "437.67"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "MANSI SHARE AND STOCK BROKING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "532156",
+   "price": "438.43"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "NEO APEX SHARE BROKING SERVICES LLP",
+   "side": "SELL",
+   "qty": "500033",
+   "price": "438.26"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "INTENSIVE SOFTSHARE PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "400000",
+   "price": "436.95"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "TECHNOCRAF",
+   "name": "Technocraft Ventures Ltd",
+   "client": "GOVIND JI GUPTA",
+   "side": "SELL",
+   "qty": "229788",
+   "price": "345.23"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": "2475661",
+   "price": "210.06"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1597839",
+   "price": "208.01"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "SELL",
+   "qty": "1138041",
+   "price": "210.27"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": "2472892",
+   "price": "211.07"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1503463",
+   "price": "210.62"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": "657559",
+   "price": "212.75"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "SHARE INDIA SECURITIES LIMITED",
+   "side": "SELL",
+   "qty": "474288",
+   "price": "211.93"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": "893854",
+   "price": "209.23"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "950387",
+   "price": "215.13"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "SELL",
+   "qty": "1340622",
+   "price": "209.66"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1001621",
+   "price": "215.03"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "298431",
+   "price": "219.63"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MATHISYS QUANTCAP LLP",
+   "side": "SELL",
+   "qty": "709871",
+   "price": "211.29"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "391206",
+   "price": "208.02"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MARWADI CHANDARANA INTERMEDIARIES BROKERS PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "424630",
+   "price": "219.58"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "JUMP TRADING FINANCIAL INDIA PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1916784",
+   "price": "210.95"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "1901445",
+   "price": "211.61"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": "2081949",
+   "price": "208.32"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "3723253",
+   "price": "212.44"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "BLITZQUANT RESEARCH LLP",
+   "side": "SELL",
+   "qty": "2619974",
+   "price": "211.10"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma Limited",
+   "client": "QI-CAP INVESTMENTS PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "580969",
+   "price": "206.80"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "WAAREERTL",
+   "name": "Waaree Renewable Tech Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": "534689",
+   "price": "614.28"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "WAAREERTL",
+   "name": "Waaree Renewable Tech Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": "749925",
+   "price": "613.84"
+  }
+ ]
+}

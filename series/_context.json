@@ -1,0 +1,56 @@
+{
+ "fetched_at": "2027-01-01T14:50:22+05:30",
+ "source": "Upstox API (analytics token)",
+ "india_vix": 13.35,
+ "india_vix_prev_close": 13.37,
+ "resolved_keys": {
+  "NIFTY": "NSE_INDEX|Nifty 50",
+  "BANKNIFTY": "NSE_INDEX|Nifty Bank",
+  "FINNIFTY": "NSE_INDEX|Nifty Fin Service",
+  "MIDCPNIFTY": "NSE_INDEX|NIFTY MID SELECT",
+  "NIFTYNXT50": "NSE_INDEX|Nifty Next 50",
+  "SENSEX": "BSE_INDEX|SENSEX",
+  "BANKEX": "BSE_INDEX|BANKEX"
+ },
+ "status": {
+  "BANKNIFTY": "ok (225 strikes, expiry 2027-01-25)",
+  "NIFTY": "ok (88 strikes, expiry 2027-01-05)",
+  "SENSEX": "ok (160 strikes, expiry 2027-01-07)"
+ },
+ "burst": {
+  "snapshots": 10,
+  "interval_sec": 30.0
+ },
+ "log": [
+  "2027-01-01T14:45:52+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:45:52+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:45:52+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:46:22+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:46:22+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:46:22+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:46:52+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:46:52+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:46:52+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:47:22+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:47:22+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:47:22+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:47:52+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:47:52+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:47:52+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:48:22+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:48:22+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:48:22+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:48:52+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:48:52+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:48:52+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:49:22+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:49:22+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:49:22+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:49:52+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:49:52+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:49:52+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)",
+  "2027-01-01T14:50:22+05:30 BANKNIFTY: ok (225 strikes, expiry 2027-01-25)",
+  "2027-01-01T14:50:22+05:30 NIFTY: ok (88 strikes, expiry 2027-01-05)",
+  "2027-01-01T14:50:22+05:30 SENSEX: ok (160 strikes, expiry 2027-01-07)"
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "fetched_at": "2027-01-02T02:31:35+05:30",
+ "source": "NSE block.csv",
+ "deals": [
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
+   "side": "BUY",
+   "qty": "254500",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL SELECT OPPORTUNITIES FUND SERIES IV",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
+   "side": "BUY",
+   "qty": "921053",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
+   "side": "BUY",
+   "qty": "1300000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "FRANKLIN TEMPLETON MUTUAL FUND",
+   "side": "BUY",
+   "qty": "259000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL ASSET MANAGEMENT COMPANY LIMITED",
+   "side": "BUY",
+   "qty": "384885",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL FOUNDERS FUND",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL FOUNDERS FUND SERIES I",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL FOUNDERS FUND SERIES III",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL FOUNDERS FUND SERIES IV",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL FOUNDERS FUND SERIES PLUS",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL FOUNDERS FUND SERIES V",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL FOUNDERS FUND SERIES VI",
+   "side": "BUY",
+   "qty": "329000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL MUTUAL FUND",
+   "side": "BUY",
+   "qty": "70000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL MUTUAL FUND",
+   "side": "BUY",
+   "qty": "109000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MOTILAL OSWAL MUTUAL FUND",
+   "side": "BUY",
+   "qty": "150000",
+   "price": "760.00"
+  },
+  {
+   "date": "01-JAN-2027",
+   "symbol": "BLUESTONE",
+   "name": "BlueStone Jewel Lfstl Ltd",
+   "client": "MIH INVESTMENTS ONE B.V.",
+   "side": "SELL",
+   "qty": "6080438",
+   "price": "760.00"
+  }
+ ]
+}
